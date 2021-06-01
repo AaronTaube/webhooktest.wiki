@@ -1,2 +1,2 @@
 Welcome to the webhooktest wiki!
-This is only a test
+Testing Webhook
